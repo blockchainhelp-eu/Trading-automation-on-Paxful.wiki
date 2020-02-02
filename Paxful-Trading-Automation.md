@@ -1,0 +1,2 @@
+Crypto trading bot can either maximize the profits of its user or potentially cause great losses.  User-defined bots have, to a great extent, reaped big profits for many individuals. But like any other technology, they are becoming outdated fast and their efficiency is being reduced. Crypto trading is also becoming a tougher nut to crack. Keeping up with changes requires one to use the very best and latest crypto trading bot so they can realize substantial profits.
+
